@@ -1,0 +1,12 @@
+.kube/
+.minikube/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+*.secret.yaml
+
+trivy-cache/
